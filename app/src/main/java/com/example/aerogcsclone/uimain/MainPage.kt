@@ -2,7 +2,6 @@ package com.example.aerogcsclone.uimain
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
-
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.*
@@ -10,9 +9,7 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-
 import androidx.compose.ui.graphics.Color
-
 import androidx.compose.ui.unit.dp
 
 
@@ -31,10 +28,9 @@ fun MainPage() {
             modifier = Modifier
                 .weight(1f)
                 .fillMaxWidth()
-                .background(Color.DarkGray), // Map placeholder
-            contentAlignment = Alignment.Center
         ) {
-            Text("Map Placeholder", color = Color.White)
+            // ✅ Integrated Map here
+            GcsMap()
 
             // 🔹 Bottom Left Status Panel
             StatusPanel(
@@ -52,7 +48,6 @@ fun MainPage() {
         }
     }
 }
-
 
 @Composable
 fun StatusPanel(modifier: Modifier = Modifier) {
